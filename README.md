@@ -2,10 +2,6 @@
 
 Site institucional estático de apresentação da mentoria virtual. HTML, CSS e JavaScript, sem instalação ou build.
 
-## Publicar na Vercel
-
-Importe este repositório, escolha **Other** como Framework Preset, mantenha a raiz e deixe os comandos de build e instalação vazios. O arquivo index.html é a página inicial.
-
 ## Conteúdo
 
 - Apresentação da mentoria com identidade azul-marinho, turquesa e dourado.
